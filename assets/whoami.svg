@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="400" height="132" viewBox="0 0 400 132" role="img" aria-labelledby="title">
+  <title id="title">whoami: Arush Bodla</title>
+  <style>
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, 'Liberation Mono', monospace; fill: #e6eae7; }
+    .p { font-size: 13px; }
+    .dim { fill: #8b948f; }
+    .a { fill: #e3b341; }
+    .name { font-size: 30px; font-weight: 700; fill: #7ee787; }
+    /* Final (static) state is fully lit; the animation only plays dim -> lit once. */
+    .sq { fill: #7ee787; animation: lit 0.35s ease-out backwards; }
+    @keyframes lit { from { fill: #1c2620; } }
+    @media (prefers-reduced-motion: reduce) { .sq { animation: none; } }
+  </style>
+  <rect x="0.5" y="0.5" width="399" height="131" rx="8" fill="#0e1110" stroke="#2a312d"/>
+  <text x="20" y="30" class="t p"><tspan class="dim">arush@github:~</tspan><tspan class="a">$</tspan> whoami</text>
+  <text x="20" y="74" class="t name" textLength="198" lengthAdjust="spacing">ARUSH BODLA</text>
+  <rect x="226" y="51" width="16" height="28" class="a"/>
+  <g>
+    <rect class="sq" x="20"  y="96" width="14" height="14" rx="2" style="animation-delay:.10s"/>
+    <rect class="sq" x="38"  y="96" width="14" height="14" rx="2" style="animation-delay:.16s"/>
+    <rect class="sq" x="56"  y="96" width="14" height="14" rx="2" style="animation-delay:.22s"/>
+    <rect class="sq" x="74"  y="96" width="14" height="14" rx="2" style="animation-delay:.28s"/>
+    <rect class="sq" x="92"  y="96" width="14" height="14" rx="2" style="animation-delay:.34s"/>
+    <rect class="sq" x="110" y="96" width="14" height="14" rx="2" style="animation-delay:.40s"/>
+    <rect class="sq" x="128" y="96" width="14" height="14" rx="2" style="animation-delay:.46s"/>
+    <rect class="sq" x="146" y="96" width="14" height="14" rx="2" style="animation-delay:.52s"/>
+  </g>
+</svg>
